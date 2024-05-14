@@ -1,6 +1,5 @@
 Welcome to the gitflow-example wiki!
 
-* 관련 로컬 저장소 파일은 **커밋 번호  [3f86e74]** 에 있습니다.(https://github.com/AdvancedTechnologyInc/lobby/blob/main/Etc/gitflow.zip)
 * git 브랜치에는 여러가지 전략이 있습니다. 이중 회사의 프로젝트와 어울리고 가장 널리 사용되는 **gitflow 브랜치 전략** 에 대해 정리하고자 합니다.
 
 ## A. 가상의 프로젝트와 목표
